@@ -595,9 +595,9 @@ button, select, input { font: inherit; }
 
 /* Header: the Deepgram wordmark in place of the text heading */
 .brand { display: flex; align-items: center; }
-.brand-logo { height: 22px; width: auto; display: block; }
-/* The kit's wordmark is off-white (made for the stage); darken it on light paper */
-body:not(.dark-mode) .brand-logo { filter: invert(1); }
+/* Wordmark color is set on the logo itself: Pure White on dark, Off-Black on light */
+.dg-wordmark { height: 32px; width: auto; display: block; color: #1D1D1D; }
+body.dark-mode .dg-wordmark { color: #FFFFFF; }
 .header-title { font-weight: 600; letter-spacing: -0.01em; }
 
 /* Section headings and small labels use the kit's mono label style */
